@@ -7,6 +7,8 @@ location: ""
 
 Yogurt-curry chicken breasts cooked sous vide, seared hard for a caramelized crust and served over a coconut curry sauce.
 
+**Estimated weight after preparation:** about 2,400 g in total (roughly 240 g per serving), counting the cooked chicken (about 1,300 g) and the finished sauce (about 1,100 g). Weigh your own batch for an exact figure.
+
 ## Ingredients
 
 - 1,564 g boneless skinless chicken breasts (4 whole breasts)
@@ -53,6 +55,10 @@ Chicken should be skinless, since skin turns rubbery sous vide. A kitchen torch 
   "totalTime": "PT2H45M",
   "recipeCategory": "Main course",
   "recipeCuisine": "Indian-inspired",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "240 g"
+  },
   "recipeIngredient": [
     "1,564 g boneless skinless chicken breasts (4 whole breasts)",
     "8 tbsp (120 g) plain yogurt",
